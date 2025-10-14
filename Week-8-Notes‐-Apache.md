@@ -1,0 +1,12 @@
+- Apache HTTPD
+ -Large open source umbrella project of which HTTP server (httpd) is a single large component
+-its free
+0Runs on Linux, can be coerced to run on windows
+-Web Default Root Directory: /var/www/html
+- Port 80(http)/443(https) TCP
+- REALMD
+ -allows us to leverage centralized authentication of AD for Linux Systems
+- Each Linux system has its own local /etc/passwd and /etc/shadow
+- Allows for a single point of admin over all accounts for the entire AD domain
+- LDAP= Lightweight Directory Access Protocol
+- Web01- PRE FLIGHT CHECK
